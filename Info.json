@@ -1,0 +1,9 @@
+{
+  "name": "Night Shift off in fullscreen",
+  "identifier": "cz.zbytovsky.iina-night-shift",
+  "version": "1.0.0",
+  "author": { "name": "Pavel" },
+  "description": "Turns Night Shift off while a video plays in fullscreen and restores it 20 s after it stops.",
+  "entry": "main.js",
+  "permissions": ["file-system"]
+}
